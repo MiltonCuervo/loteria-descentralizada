@@ -1,0 +1,304 @@
+/* src/App.css */
+
+/* Reset de estilos globales */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b0c10;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Contenedor principal de la aplicación */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Encabezado */
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 1.5px solid #1f2833;
+  padding-bottom: 25px;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.app-subtitle {
+  color: #66fcf1;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+/* Barra de estado */
+.status-bar {
+  background-color: #1f2833;
+  border: 1px solid #45f3ff33;
+  border-radius: 8px;
+  padding: 14px 20px;
+  margin-bottom: 35px;
+  font-size: 0.95rem;
+  color: #66fcf1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Botón de conexión central */
+.connect-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40vh;
+}
+
+.connect-button {
+  background-color: #45f3ff;
+  color: #0b0c10;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 36px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 252, 241, 0.3);
+  transition: all 0.2s ease-in-out;
+}
+
+.connect-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 252, 241, 0.5);
+}
+
+/* Rejilla de tarjetas (Grid) */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+/* Tarjeta individual */
+.card {
+  background-color: #15161e;
+  border: 1.5px solid #1f2833;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: #66fcf1;
+}
+
+.card h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 15px;
+  border-left: 4px solid #66fcf1;
+  padding-left: 10px;
+}
+
+.card .text {
+  color: #c5c6c7;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.card .small-text {
+  color: #c5c6c7;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+/* Visualización de la dirección */
+.address-text {
+  background-color: #0b0c10;
+  border: 1px solid #1f2833;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.8rem;
+  color: #66fcf1;
+  word-break: break-all;
+  margin: 10px 0 20px 0;
+}
+
+/* Contenedor de balance */
+.balance-container {
+  background-color: #0b0c10;
+  border: 1px solid #1f2833;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.balance-label {
+  color: #c5c6c7;
+  font-size: 0.95rem;
+}
+
+.balance-value {
+  color: #45f3ff;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+/* Campos de entrada e inputs */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  width: 100%;
+}
+
+.input-field {
+  flex: 1;
+  background-color: #0b0c10;
+  border: 1.5px solid #1f2833;
+  border-radius: 6px;
+  color: #ffffff;
+  padding: 12px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-field:focus {
+  border-color: #66fcf1;
+}
+
+/* Botones de acción */
+.btn {
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: #45f3ff;
+  color: #0b0c10;
+}
+
+.btn-primary:hover {
+  background-color: #66fcf1;
+}
+
+.btn-danger {
+  background-color: #fc4545;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background-color: #ff6666;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1.5px solid #45f3ff;
+  color: #45f3ff;
+  width: 100%;
+  margin-top: auto;
+}
+
+.btn-outline:hover {
+  background-color: #45f3ff1a;
+}
+
+.btn-admin {
+  background-color: #9c27b0;
+  color: #ffffff;
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(156, 39, 176, 0.3);
+}
+
+.btn-admin:hover {
+  background-color: #ba68c8;
+}
+
+/* Sección de Boletos Adquiridos */
+.ticket-section {
+  margin-top: 20px;
+  border-top: 1.5px solid #1f2833;
+  padding-top: 15px;
+}
+
+.ticket-section h3 {
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.no-tickets-text {
+  color: #c5c6c7;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.ticket-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.ticket-badge {
+  background-color: #1f2833;
+  border: 1px solid #66fcf1;
+  color: #66fcf1;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Contenedor del ganador */
+.winner-info {
+  margin-top: 20px;
+  background-color: #0b1a14;
+  border: 1.5px solid #2e7d32;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.winner-info h3 {
+  color: #81c784;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.winner-address {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.8rem;
+  color: #81c784;
+  word-break: break-all;
+}
